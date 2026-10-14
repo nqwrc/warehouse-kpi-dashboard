@@ -1,9 +1,9 @@
 # status
 
-state: paused
+state: archived
 goal: personal
 remote: github-public
-updated: 2026-09-29
+updated: 2026-10-14
 stale-after-days: 30
 
 ## kpi
@@ -21,3 +21,6 @@ stale-after-days: 30
 
 ## blockers
 - none
+
+## archived
+- 2026-10-14, Nicola: "non mi serve". Moved to D:\_archive\warehouse-kpi-dashboard.
